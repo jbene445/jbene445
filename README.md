@@ -1,16 +1,13 @@
-## Hi there 👋
+# hey, i'm jonah
 
-<!--
-**jbene445/jbene445** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Writing code, breaking things, fixing things, 
+and occasionally reading the documentation.
 
-Here are some ideas to get you started:
+currently interested in:
+- software engineering
+- machine learning
+- data science
+- cybersecurity
+- open source
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+currently learning, always debugging.
